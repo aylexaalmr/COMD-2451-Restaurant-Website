@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <title> Rico Chimi </title>
+        <meta content="width=device-width, initial-scale=1.0" name="viewport">
+        <link href="css/style.css" rel="stylesheet">
+        <link rel="stylesheet" href="https://www.w3schools.com/w3css/5/w3.css">
+        <!-- Favicon -->
+        <link href="img/favicon.ico" rel="icon">
+
+        <!-- Google Fonts -->
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Coiny&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+        <link href="https://fonts.googleapis.com/css2?family=Coiny&display=swap" rel="stylesheet">
+
+        <!-- Font Awesome -->
+        <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.10.0/css/all.min.css" rel="stylesheet">
+    </head>
+
+    <body>
+        <!-- Navbar Start -->
+        <nav class="navbar navbar-expand-lg bg-none navbar-light py-3 sticky-top">
+            <a href="index.html" class="navbar-brand px-lg-4 m-0">
+                <h1 class="h1 m-0 display-4 w3-text-black">
+                    <img src="assets/rico_chimi_logo-03.png" alt="Logo for Rico Chimi Restaurant featuring a bright red to yellow gradient text, a black bun and a large red soda cup." width="80"> Rico Chimi 
+                </h1>
+            </a>
+            <button type="button" class="navbar-toggler w3-text-black" data-toggle="collapse" data-target="#navbarCollapse">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse justify-content-between" id="navbarCollapse">
+                <div class="navbar-nav ml-auto p-4">
+                    <a href="#about" class="nav-item nav-link w3-text-black w3-hover-text-gray"><b> About </b></a>
+                    <a href="#menu" class="nav-item nav-link w3-text-black  w3-hover-text-gray"><b> Menu </b></a>
+                    <a href="#contact" class="nav-item nav-link w3-text-black  w3-hover-text-gray"><b> Contact </b></a>
+                </div>
+            </div>
+        </nav>
+        <!-- Navbar End -->
+
+        <!-- Slideshow Start -->
+        <div class="slideshow-container w3-display-container"> 
+            <div class="mySlides w3-animate-opacity" style="display:block;">
+                 <img src="assets/yaroa_slideshow.jpg" alt="Yaroa slideshow"> 
+            </div> 
+            <div class="mySlides w3-animate-opacity" style="display:none;"> 
+                <img src="assets/empanadas_slideshow.jpg" alt="Empanadas slideshow"> 
+            </div> 
+            <div class="mySlides w3-animate-opacity" style="display:none;"> 
+                <img src="assets/chimi_slideshow.jpg" alt="Chimi slideshow"> 
+            </div>
+            <button class="w3-button w3-black w3-hover-white slideshow-prev" onclick="plusDivs(-1)">❮</button> 
+            <button class="w3-button w3-black w3-hover-white slideshow-next" onclick="plusDivs(1)">❯</button>
+        </div>
+        <script>
+            var slideIndex = 1;
+            showDivs(slideIndex);
+            function plusDivs(n) {
+            showDivs(slideIndex += n);
+            }
+            function showDivs(n) {
+            var i;
+            var x = document.getElementsByClassName("mySlides");
+            if (n > x.length) {slideIndex = 1}
+            if (n < 1) {slideIndex = x.length} ;
+            for (i = 0; i < x.length; i++) {
+                x[i].style.display = "none";
+            }
+            x[slideIndex-1].style.display = "block";
+        }
+        </script>
+        <!-- Slideshow End -->
+
+        <!-- About Start -->
+        <div id="about" class="container-fluid py-5">
+            <div class="container">
+                <div class="section-title">
+                    <h2 class="h2 display-4 w3-text-black">About Us</h2>
+                    <p class="about-us w3-text-gray"> At Rico Chimi, we’re serving up the bold, soulful flavors of the Dominican Republic right in the heart of Brooklyn since 2006. Our signature dishes, especially curated to capture the essence of Dominican Republic, channels the energy of the street life with every bite. Our recipes are rooted in tradition, but made with quality ingredients and a modern twist. Whether you’re craving late-night comfort or just want to treat yourself, we bring the island vibes, sabor and corazón of Dominican street food to you. </p>
+                </div>
+            </div>
+        </div>
+        <!-- About End -->
+        <!-- Menu Start -->
+        <div id="menu" class="container-fluid menu-desc">
+            <div class="container">
+                <div class="section-title">
+                    <h2 class="h2 display-4" style="color: black;"> Menu </h2>
+                </div>
+                <div class="row">
+                    <div class="col-lg-6">
+                        <h2 class="h2 mb-5" style="color: black;">Antojitos</h2>
+                        <div class="row align-items-center-start mb-5">
+                            <div class="col-4 col-sm-3">
+                                <img class="w-100 rounded-circle mb-3 mb-sm-0" src="assets/empanadas.jpg" alt="Deep-fried, golden brown empanadas with a bubbly crust, sitting in a wire basket.">
+                                <h5 class="menu-price">$3.50</h5>
+                            </div>
+                            <div class="col-8 col-sm-9">
+                                <h4 class="h4">Empanadas</h4>
+                                    <ul class="m-0">
+                                        <li> Cheese </li>
+                                        <li> Chicken & Cheese </li>
+                                        <li> Beef and Cheese </li>  
+                                        <li> Ham & Cheese </li>
+                                        <li> Cuban (slow roasted pork, smoked ham, cheese) </li>
+                                        <li> Hawaian (caramelized pineapple, smoked ham, cheese) </li> 
+                                    </ul>
+                            </div>
+                        </div>
+                        <div class="row align-items-center-start mb-5">
+                            <div class="col-4 col-sm-3">
+                                <img class="w-100 rounded-circle mb-3 mb-sm-0" src="assets/yuca_rellena.jpg" alt="Fried stuffed cassava cut open with ground beef filling.">
+                                <h5 class="menu-price">$5.50</h5>
+                            </div>
+                            <div class="col-8 col-sm-9">
+                                <h4 class="h4">Yuca Rellena</h4>
+                                <p class="m-0 ">Mashed cassava balls filled with cheese or chicken and fried until golden.</p>
+                                <ul class="m-0">
+                                    <li> Cheese </li>
+                                    <li> Chicken </li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-6 push-down">
+                        <div class="row align-items-center-start mb-5">
+                            <div class="col-4 col-sm-3">
+                                <img class="w-100 rounded-circle mb-3 mb-sm-0" src="assets/quipe.jpg" alt="Fried, crispy bulgur wheat filled with beef, served on a bed of cilantro.">
+                                <h5 class="menu-price">$5.50</h5>
+                            </div>
+                            <div class="col-8 col-sm-9">
+                                <h4 class="h4">Quipes</h4>
+                                <p class="m-0">Spiced ground meat or chicken and bulgur wheat shaped into a fried cylinder.</p>
+                                <ul class="m-0">
+                                    <li> Ground Beef </li>
+                                    <li> Chicken </li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="container-fluid pt-5 menu-desc">
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-6">
+                        <h2 class="h2 mb-5 w3-text-black">The Classics</h2>
+                        <div class="row align-items-center-start mb-5">
+                            <div class="col-4 col-sm-3">
+                                <img class="w-100 rounded-circle mb-3 mb-sm-0" src="assets/chimi.jpg" alt="Close up of a Chimi cut in half, showing meat, cabbage, ketchup and lots of sauce.">
+                                <h5 class="menu-price">$11.95</h5>
+                            </div>
+                            <div class="col-8 col-sm-9">
+                                <h4 class="h4">Chimis</h4>
+                                <p class="m-0">Classic Dominican burger with cabbage, onions, tomatoes, signature sauce & ketchup in a toasted sour dough bread.    
+                                </p>
+                                <ul class="m-0">
+                                            <li> Beef </li>
+                                            <li> Steak </li>
+                                            <li> Roasted Pork </li>  
+                                            <li> Chicken </li>
+                                            <li> Double Meat </li>
+                                            <li> Chicken & Steak </li> 
+                                            <li> Roasted Pork & Chicken </li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="row align-items-center-start mb-5">
+                            <div class="col-4 col-sm-3">
+                                    <img class="w-100 rounded-circle mb-3 mb-sm-0" src="assets/yaroa.jpg" alt="Dominican casserole served in a foil container, topped with melted cheese, ketchup and sauce.">
+                                    <h5 class="menu-price">$14.50</h5>
+                            </div>
+                            <div class="col-8 col-sm-9">
+                                <h4 class="h4">Yaroa</h4>
+                                <p class="m-0"> Layers of mashed ripe plantains or french fries, topped with seasoned shredded or minced meat, melted cheese, ketchup and our signature sauce.
+                                </p>
+                                <ul class="m-0">
+                                    <li> Pulled Chicken </li>
+                                    <li> Steak </li>
+                                    <li> Roasted Pork</li>
+                                    <li> Ground Beef </li>
+                                    <li> Mixed </li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-6 push-down">
+                        <div class="row align-items-center-start mb-5">
+                            <div class="col-4 col-sm-3">
+                                <img class="w-100 rounded-circle mb-3 mb-sm-0" src="assets/mofonguitos.jpg" alt="Fried green plantain cups topped with shredded cheese.">
+                                <h5 class="menu-price">$16.50</h5>
+                            </div>
+                            <div class="col-8 col-sm-9">
+                                <h4 class="h4">Mofonguitos</h4>
+                                <p class="m-0">4 mofongo baskets topped with pico de gallo, shredded cheese and garlic sauce.</p>
+                                <ul class="m-0">
+                                    <li> Pork Rinds </li>
+                                    <li> Steak </li>
+                                    <li> Chicken </li>
+                                    <li> Fish </li>
+                                    <li> Roasted Pork </li>
+                                    <li> Vegetarian </li>
+                                </ul>
+                            </div>
+                            <div class="row align-items-center-start mb-5 push-down">
+                                <div class="col-4 col-sm-3">
+                                    <img class="w-100 rounded-circle mb-3 mb-sm-0" src="assets/patacon.jpg" alt="Sandwich using fried plantains as bread filled with beef, cheese, ketchup and lettuce.">
+                                    <h5 class="menu-price">$16.50</h5>
+                                </div>
+                                <div class="col-8 col-sm-9">
+                                    <h4 class="h4">Patacones</h4>
+                                    <p class="m-0">Crispy green plantains sandwich filled with grilled hard cheese, lettuce, tomatoes, ketchup and our signature mayo.</p>
+                                    <ul class="m-0">
+                                        <li> Grilled Chicken </li>
+                                        <li> Steak </li>
+                                        <li> Roasted Pork </li>
+                                        <li> Vegetarian </li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="container-fluid pt-5 menu-desc">
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-6">
+                        <h2 class="h2 mb-5 w3-text-black">Drinks</h2>                       
+                        <div class="row align-items-center-start mb-5">
+                            <div class="col-4 col-sm-3">
+                                <img class="w-100 rounded-circle mb-3 mb-sm-0" src="assets/morir_sonando.jpg" alt="Tall glass of milk and orange drink mixed over ice with an orange slice garnish.">
+                                <h5 class="menu-price">$6.50</h5>
+                            </div>
+                            <div class="col-8 col-sm-9">
+                                <h4 class="h4">Morir Soñando</h4>
+                                <p class="m-0"> Drink made from a blend of fresh orange juice, milk, sugar and vanilla. </p>
+                            </div>
+                        </div>
+                        <div class="row align-items-center-start mb-5">
+                            <div class="col-4 col-sm-3">
+                                <img class="w-100 rounded-circle mb-3 mb-sm-0" src="assets/juices.jpg" alt="Three glasses of natural juices with fresh fruit slices around them.">
+                                <h5 class="menu-price">$5.50</h5>
+                            </div>
+                            <div class="col-8 col-sm-9">
+                                <h4 class="h4">Juices</h4>
+                                    <ul class="m-0">
+                                        <li> Passion Fruit </li>
+                                        <li> Cherry </li>
+                                        <li> Lemonade </li>  
+                                        <li> Tamarind </li>
+                                        <li> Orange </li>
+                                        <li> Pineapple </li> 
+                                    </ul>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-6 push-down">
+                        <div class="row align-items-center-start mb-5">
+                            <div class="col-4 col-sm-3">
+                                <img class="w-100 rounded-circle mb-3 mb-sm-0" src="assets/water.jpg" alt="A clear plastic bottle of water with a blue cap, surrounded by splashes of water.">
+                                <h5 class="menu-price">$1.95</h5>
+                            </div>
+                            <div class="col-8 col-sm-9">
+                                <h4 class="h4">Water</h4>
+                            </div>
+                        </div>
+                        <div class="row align-items-center-start mb-5">
+                            <div class="col-4 col-sm-3">
+                                <img class="w-100 rounded-circle mb-3 mb-sm-0" src="assets/country_club_soda.jpg" alt="Five glass bottles of soda in various flavors (grape, pineapple, orange, merengue and rapsberry) lined up.">
+                                <h5 class="menu-price">$2.50</h5>
+                            </div>
+                            <div class="col-8 col-sm-9">
+                                <h4 class="h4">Soda</h4>
+                                <p class="m-0"> Classic, brightly colored, carbonated soft drink line from the Dominican Republic, known for its unique and fruity tropical flavors. </p>
+                                <ul class="m-0">
+                                    <li> Raspberry </li>
+                                    <li> Merengue </li>
+                                    <li> Grape </li>
+                                    <li> Pineapple </li>
+                                    <li> Orange </li>
+                                </ul>
+                            </div>
+                        </div> 
+
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Menu End -->
+
+        <!-- Footer & Contact Start -->
+        <div id="contact" class="container-fluid footer text-white px-0 position-relative overlay-top">
+            <div class="row mx-0 pt-5 px-sm-3 px-lg-5 mt-4 ">
+                <div class="contact-info align-items-center col-md-6 mb-5">
+                    <h4 class="h4-footer text-white mb-4 h4" style="padding-bottom: 6px;">Get In Touch</h4>
+                    <p><i class="fa fa-map-marker-alt mr-2"></i>2928 Atlantic Ave, Brooklyn, NY 11207</p>
+                    <a href="tel:16316497906" class="w3-hover-text-grey"><i class="fa fa-phone-alt mr-2"></i>(631) 649-7906</a>
+                    <p style="margin-top: 15px;"><i class="fa fa-map-marker-alt mr-2"></i>1492 Myrtle Ave, Brooklyn, NY 11237</p>
+                    <a href="tel:17183663777" class="w3-hover-text-grey"><i class="fa fa-phone-alt mr-2"></i>(718) 366-3777</a>
+                </div>
+                <div class="contact-info col-md-6 mb-5">
+                <h4 class="h4-footer text-white mb-4 h4">Open Hours</h4>
+                <div class="row">
+                    <div class="col-12 col-12 col-md-6">
+                    <h6 class="contact-info text-white mb-2"> <b>2928 Atlantic Ave</b></h6>
+                    <p class="mb-0">
+                        Sun 12:00 pm - 4:00 am<br>
+                        Mon 12:00 pm - 12:00 am<br>
+                        Tue 12:00 pm - 12:00 am<br>
+                        Wed 12:00 pm - 11:45 pm<br>
+                        Thu 12:00 pm - 11:45 pm<br>
+                        Fri 12:00 pm - 3:00 am<br>
+                        Sat 12:00 pm - 4:00 am
+                    </p>
+                    </div>
+
+                    <div class="col-12 col-md-6">
+                    <h6 class="contact-info text-white mb-2"> <b>1492 Myrtle Ave</b></h6>
+                    <p class="mb-0">
+                        Sun 12:30 pm - 4:00 am <br>
+                        Mon 4:00 pm - 12:00 am <br>
+                        Tue 4:00 pm - 12:00 am <br>
+                        Wed 4:00 pm - 12:00 am <br>
+                        Thu 12:00 pm - 1:00 am <br>
+                        Fri 12:30 pm - 12:00 am <br>
+                        Sat 12:30 pm - 4:00 am
+                    </p>
+                    </div>
+                </div>
+                </div>
+            </div>
+            <div class="container-fluid text-center text-white border-top mt-4 py-4 px-sm-3 px-md-5" style="border-color: rgba(256, 256, 256, .1) !important;">
+                <div class="align-items-center">
+                        <a class="btn btn-lg btn-outline-light btn-lg-square mr-2" href="https://www.facebook.com/p/Rico-Chimi-Restaurant-61553041120398/"><i class="fab fa-facebook-f"></i></a>
+                        <a class="btn btn-lg btn-outline-light btn-lg-square" href="https://www.instagram.com/ricochimi/?hl=en"><i class="fab fa-instagram"></i></a>
+                </div>
+            </div>
+        </div>
+        <!-- Footer End -->
+        <!-- JavaScript Libraries -->
+        <script src="https://code.jquery.com/jquery-3.4.1.min.js"></script>
+        <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.4.1/js/bootstrap.bundle.min.js"></script>
+    </body>
+</html>
